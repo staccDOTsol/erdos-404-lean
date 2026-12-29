@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # erdos-404-lean
 
 Standalone zero-Mathlib Lean 4.37.1 formalization proving exact `f(a, p) = v_p(a!)` classifications on three infinite residue classes for Erdos Problem #404.
